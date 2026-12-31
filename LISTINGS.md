@@ -1,8 +1,8 @@
 # 墨尔本整租索引
 
-2026-12-30 更新 · 共 144 套 · [打开互动地图](https://binng907.github.io/melbourne-rent-map/)
+2026-12-31 更新 · 共 152 套 · [打开互动地图](https://binng907.github.io/melbourne-rent-map/)
 
-[二月起租三房（8）](#二月起租三房) · [其他有场次的三房（19）](#其他有场次的三房) · [其他三房（82）](#其他三房) · [四卧以上整租（2）](#四卧以上整租) · [待核实（33）](#待核实)
+[二月起租三房（8）](#二月起租三房) · [其他有场次的三房（20）](#其他有场次的三房) · [其他三房（84）](#其他三房) · [四卧以上整租（3）](#四卧以上整租) · [待核实（37）](#待核实)
 
 点地址查看地图和详情，点平台名打开原广告。周租为整套租金。二月三房优先列出 2027 年 2 月 10–20 日可入住的房源。
 
@@ -12,19 +12,15 @@
 
 **[A080 · 1401/483 Swanston Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A080)**  
 **A$1,495/周** · 3 卧 2 卫 · 带家具 · 2027 年 2 月 12 日起  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445697884) 需联系中介　·　[其他来源](https://www.apartmentlivingmelbourne.com.au/properties/1401-483-swanston-street-melbourne-cbd/) 看房待核实
+[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445697884) 需联系中介　·　[其他来源](https://www.apartmentlivingmelbourne.com.au/properties/1401-483-swanston-street-melbourne-cbd/) 有预约入口
 
 **[B001 · 2103/915 Collins Street, Docklands](https://binng907.github.io/melbourne-rent-map/?id=B001)**  
 **A$1,300/周** · 3 卧 2 卫 · 带家具 · 2027 年 2 月 15 日起  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-docklands-445435188) 需联系中介　·　[Domain](https://www.domain.com.au/2103-915-collins-street-docklands-vic-3008-18414548) 有预约入口
 
-**[A085 · 3605/500 Elizabeth Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A085)**  
-**A$950/周** · 3 卧 2 卫 · 带家具 · 2027 年 2 月 1 日起  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445806464) 需联系中介　·　[Domain](https://www.domain.com.au/3605-500-elizabeth-st-melbourne-vic-3000-18502061) 有预约入口　·　[其他来源](https://www.ratemyagent.com.au/real-estate-agency/levic-group-pty-ltd/leasing/property-listings/3605-500-elizabeth-st-melbourne-akdca6) 需联系中介
-
 **[A002 · 3102/38 Rose Lane, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A002)**  
 **A$1,200/周** · 3 卧 2 卫 · 带家具 · 2027 年 2 月 1 日起  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445341932) 看房待核实
+[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445341932) 需联系中介
 
 **[B003 · 3805/100 Harbour Esplanade, Docklands](https://binng907.github.io/melbourne-rent-map/?id=B003)**  
 **A$1,450/周** · 3 卧 2 卫 · 带家具 · 2027 年 2 月 1 日起  
@@ -32,11 +28,15 @@
 
 **[A001 · 1814/560 Lonsdale Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A001)**  
 **A$1,150/周** · 3 卧 2 卫 · 带家具 · 2027 年 2 月 3 日起  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445740924) 需联系中介　·　[Domain](https://www.domain.com.au/1814-560-lonsdale-street-melbourne-vic-3000-18487259) 需联系中介
+[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445740924) 需联系中介　·　[Domain](https://www.domain.com.au/1814-560-lonsdale-street-melbourne-vic-3000-18487259) 需联系中介　·　[其他来源](https://www.homely.com.au/homes/1814-560-lonsdale-street-melbourne-vic-3000/13783098) 需联系中介
 
 **[A003 · 5507/442 Elizabeth Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A003)**  
 **A$1,350/周** · 3 卧 2 卫 · 带家具 · 2027 年 2 月 7 日起  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445745768) 需联系中介　·　[Domain](https://www.domain.com.au/5507-442-elizabeth-street-melbourne-vic-3000-18488323) 有预约入口
+[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445745768) 需联系中介　·　[Domain](https://www.domain.com.au/5507-442-elizabeth-street-melbourne-vic-3000-18488323) 有预约入口　·　[其他来源](https://www.homely.com.au/homes/5507-442-elizabeth-street-melbourne-vic-3000/13784124) 需联系中介
+
+**[A085 · 3605/500 Elizabeth Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A085)**  
+**A$950/周** · 3 卧 2 卫 · 带家具 · 2027 年 2 月 8 日起  
+[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445806464) 需联系中介　·　[Domain](https://www.domain.com.au/3605-500-elizabeth-st-melbourne-vic-3000-18502061) 需联系中介　·　[其他来源](https://www.ratemyagent.com.au/real-estate-agency/levic-group-pty-ltd/leasing/property-listings/3605-500-elizabeth-st-melbourne-akdca6) 需联系中介
 
 **[A067 · 3803/500 Elizabeth Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A067)**  
 **A$1,300/周** · 3 卧 2 卫 · 带家具 · 2027 年 2 月 22 日起  
@@ -46,21 +46,17 @@
 
 ## 其他有场次的三房
 
-**[B060 · 4001/103 South Wharf Drive, Docklands](https://binng907.github.io/melbourne-rent-map/?id=B060)**  
-**A$2,000/周** · 3 卧 3 卫 · 无家具 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-docklands-444462468) 12/30 15:55–16:10
-
-**[A058 · 7306/462 Elizabeth Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A058)**  
-**A$1,350/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-427185926) 12/30 16:00–16:15　·　[Domain](https://www.domain.com.au/7306-462-elizabeth-street-melbourne-vic-3000-13473465) 12/30 16:00–16:15　·　[其他来源](https://www.onthehouse.com.au/property-for-rent/vic/melbourne-3000/7306-462-elizabeth-st-melbourne-vic-3000-14595120) 看房待核实
-
-**[B082 · 813/60 Siddeley Street, Docklands](https://binng907.github.io/melbourne-rent-map/?id=B082)**  
-**A$950/周** · 3 卧 2 卫 · 家具待核实 · 2027 年 1 月 6 日起  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-docklands-445804040) 12/30 17:00–17:15　·　[Domain](https://www.domain.com.au/813-60-siddeley-street-docklands-vic-3008-18501610) 12/30 17:00–17:15
-
 **[B053 · 2201S/883 Collins Street, Docklands](https://binng907.github.io/melbourne-rent-map/?id=B053)**  
 **A$1,450/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-docklands-445774188) 12/31 14:20–14:35　·　[Domain](https://www.domain.com.au/2201s-883-collins-street-docklands-vic-3008-18494659) 12/31 14:20–14:35
+
+**[A010 · 4104/120 A'Beckett Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A010)**  
+**A$1,350/周** · 3 卧 2 卫 · 带家具 · 2027 年 1 月 1 日起  
+[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445736728) 01/02 11:00–11:30　·　[Domain](https://www.domain.com.au/4104-120-a-beckett-street-melbourne-vic-3000-18485721) 01/02 11:00–11:30
+
+**[B082 · 813/60 Siddeley Street, Docklands](https://binng907.github.io/melbourne-rent-map/?id=B082)**  
+**A$950/周** · 3 卧 2 卫 · 家具待核实 · 2027 年 1 月 6 日起  
+[Realestate](https://www.realestate.com.au/property-apartment-vic-docklands-445804040) 需联系中介　·　[Domain](https://www.domain.com.au/813-60-siddeley-street-docklands-vic-3008-18501610) 01/04 17:00–17:15
 
 **[A025 · 820/585 La Trobe Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A025)**  
 **A$995/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
@@ -74,9 +70,17 @@
 **A$1,050/周** · 3 卧 2 卫 · 家具待核实 · 广告标注可立即入住  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-417347781) 01/05 13:55–14:10
 
+**[B026 · 2501/151 City Road, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B026)**  
+**A$1,000/周** · 3 卧 2 卫 · 家具待核实 · 广告标注可立即入住  
+[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445570088) 需联系中介　·　[Domain](https://www.domain.com.au/2501-151-city-road-southbank-vic-3006-18444200) 01/05 14:30–14:45
+
+**[B085 · 210/250 St Kilda Road, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B085)**  
+**A$1,575/周** · 3 卧 2 卫 · 家具待核实 · 2027 年 1 月 29 日起  
+[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445807316) 需联系中介　·　[Domain](https://www.domain.com.au/210-250-st-kilda-road-southbank-vic-3006-18502204) 01/05 14:30–14:45
+
 **[A081 · 3903/8 Sutherland Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A081)**  
 **A$1,000/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445135572) 看房待核实　·　[Domain](https://www.domain.com.au/3903-8-sutherland-street-melbourne-vic-3000-18339553) 01/05 15:15–15:30
+[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445135572) 01/05 15:15–15:30　·　[Domain](https://www.domain.com.au/3903-8-sutherland-street-melbourne-vic-3000-18339553) 01/05 15:15–15:30
 
 **[B034 · 501/28 Curzon Street, West Melbourne](https://binng907.github.io/melbourne-rent-map/?id=B034)**  
 **A$1,100/周** · 3 卧 2 卫 · 家具待核实 · 广告标注可立即入住  
@@ -84,11 +88,11 @@
 
 **[B066 · 4/218 Rosslyn Street, West Melbourne](https://binng907.github.io/melbourne-rent-map/?id=B066)**  
 **A$1,280/周** · 3 卧 2 卫 · 家具待核实 · 广告标注可立即入住  
-[其他来源](https://www.areal.com.au/property/2008647/4218-rosslyn-street-west-melbourne-vic-3003/) 01/06 17:15–17:30
+[Realestate](https://www.realestate.com.au/property-townhouse-vic-west%2Bmelbourne-445029676) 01/06 17:15–17:30　·　[其他来源](https://www.areal.com.au/property/2008647/4218-rosslyn-street-west-melbourne-vic-3003/) 01/06 17:15–17:30
 
 **[B038 · 33/8 Wells Street, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B038)**  
 **A$1,250/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-443133712?sourceElement=related-properties&sourcePage=rea%3Arent%3Apdp) 01/07 10:45–11:00　·　[Domain](https://www.domain.com.au/33-8-wells-street-southbank-vic-3006-17890170) 看房待核实　·　[其他来源](https://www.raywhite.com/vic/southbank/3626417) 01/07 10:45–11:00
+[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-443133712?sourceElement=related-properties&sourcePage=rea%3Arent%3Apdp) 01/07 10:45　·　[Domain](https://www.domain.com.au/33-8-wells-street-southbank-vic-3006-17890170) 看房待核实　·　[其他来源](https://www.raywhite.com/vic/southbank/3626417) 01/07 10:45–11:00
 
 **[B005 · 907/81 City Road, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B005)**  
 **A$1,050/周** · 3 卧 2 卫 · 无家具 · 2027 年 1 月 9 日起  
@@ -100,7 +104,7 @@
 
 **[A033 · 1214/560 Lonsdale Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A033)**  
 **A$1,080/周** · 3 卧 2 卫 · 家具待核实 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445752984) 01/07 14:05–14:20　·　[Domain](https://www.domain.com.au/1214-560-lonsdale-street-melbourne-vic-3000-18489991) 01/07 14:05–14:20
+[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445752984) 01/07 14:05　·　[Domain](https://www.domain.com.au/1214-560-lonsdale-street-melbourne-vic-3000-18489991) 01/07 14:05–14:20
 
 **[A059 · 5308/560 Lonsdale Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A059)**  
 **A$1,380/周** · 3 卧 2 卫 · 家具待核实 · 广告标注可立即入住  
@@ -112,7 +116,7 @@
 
 **[B019 · 83/83 Whiteman Street, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B019)**  
 **A$880/周** · 3 卧 2 卫 · 无家具 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445725576) 01/09 09:30–09:45　·　[Domain](https://www.domain.com.au/83-83-whiteman-street-southbank-vic-3006-18483186) 01/09 09:30–09:45
+[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445725576) 01/09 09:30　·　[Domain](https://www.domain.com.au/83-83-whiteman-street-southbank-vic-3006-18483186) 01/09 09:30–09:45
 
 **[A083 · 2813/560 Lonsdale Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A083)**  
 **A$1,100/周** · 3 卧 2 卫 · 家具可选 · 2027 年 1 月 30 日起  
@@ -132,11 +136,15 @@
 
 **[B018 · 87/79 Whiteman Street, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B018)**  
 **A$820/周** · 3 卧 2 卫 · 无家具 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445420160) 需联系中介
+[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445420160) 需联系中介　·　[Domain](https://www.domain.com.au/87-79-whiteman-street-southbank-vic-3006-18410989) 有预约入口
 
 **[A018 · 1804/199 William Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A018)**  
 **A$850/周** · 3 卧 2 卫 · 家具待核实 · 广告标注可立即入住  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-436319912) 需联系中介
+
+**[A090 · 5/25 Davisons Place, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A090)**  
+**A$850/周** · 3 卧 2 卫 · 家具待核实 · 广告标注可立即入住  
+[Domain](https://www.domain.com.au/5-25-davisons-place-melbourne-vic-3000-18191244) 有预约入口
 
 **[B020 · 601/103 South Wharf Drive, Docklands](https://binng907.github.io/melbourne-rent-map/?id=B020)**  
 **A$890/周** · 3 卧 2 卫 · 家具待核实 · 广告标注可立即入住  
@@ -148,7 +156,11 @@
 
 **[B022 · 65/88 Southbank Boulevard, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B022)**  
 **A$900/周** · 3 卧 2 卫 · 无家具 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445691572) 看房待核实　·　[Domain](https://www.domain.com.au/65-88-southbank-boulevard-southbank-vic-3006-18475177) 未见预约入口
+[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445691572) 需联系中介　·　[Domain](https://www.domain.com.au/65-88-southbank-boulevard-southbank-vic-3006-18475177) 有预约入口
+
+**[B088 · 82/83 Whiteman Street, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B088)**  
+**A$920/周** · 3 卧 2 卫 · 无家具 · 广告标注可立即入住  
+[Domain](https://www.domain.com.au/82-83-whiteman-street-southbank-vic-3006-18256403) 有预约入口
 
 **[A022 · 2211/668 Bourke Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A022)**  
 **A$925/周** · 3 卧 2 卫 · 家具待核实 · 广告标注可立即入住  
@@ -182,10 +194,6 @@
 **A$1,000/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-west%2Bmelbourne-445542456) 看房待核实　·　[Domain](https://www.domain.com.au/1501-429-spencer-street-west-melbourne-vic-3003-18436398) 需联系中介
 
-**[B026 · 2501/151 City Road, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B026)**  
-**A$1,000/周** · 3 卧 2 卫 · 家具待核实 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445570088) 需联系中介　·　[Domain](https://www.domain.com.au/2501-151-city-road-southbank-vic-3006-18444200) 有预约入口
-
 **[A032 · 3405/500 Elizabeth Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A032)**  
 **A$1,080/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445450616) 看房待核实　·　[Domain](https://www.domain.com.au/3405-500-elizabeth-street-melbourne-vic-3000-18418422) 有预约入口
@@ -204,7 +212,7 @@
 
 **[B035 · 1901/5 Caravel Lane, Docklands](https://binng907.github.io/melbourne-rent-map/?id=B035)**  
 **A$1,100/周** · 3 卧 2 卫 · 无家具 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-docklands-439863972) 需联系中介　·　[Domain](https://www.domain.com.au/1901-5-caravel-lane-docklands-vic-3008-17158952) 有预约入口
+[Realestate](https://www.realestate.com.au/property-apartment-vic-docklands-439863972) 需联系中介　·　[Domain](https://www.domain.com.au/1901-5-caravel-lane-docklands-vic-3008-17158952) 看房待核实
 
 **[B079 · 502E/18 Hoff Boulevard, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B079)**  
 **A$1,100/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
@@ -228,7 +236,7 @@
 
 **[B008 · 2700/118 Kavanagh Street, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B008)**  
 **A$1,150/周** · 3 卧 2 卫 · 带家具 · 2027 年 1 月 22 日起  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445734740) 看房待核实　·　[Domain](https://www.domain.com.au/2700-118-kavanagh-street-southbank-vic-3006-15826469) 有预约入口
+[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445734740) 需联系中介　·　[Domain](https://www.domain.com.au/2700-118-kavanagh-street-southbank-vic-3006-15826469) 有预约入口
 
 **[B036 · 2707N/883 Collins Street, Docklands](https://binng907.github.io/melbourne-rent-map/?id=B036)**  
 **A$1,150/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
@@ -284,7 +292,11 @@
 
 **[B041 · 3001/100 Lorimer Street, Docklands](https://binng907.github.io/melbourne-rent-map/?id=B041)**  
 **A$1,250/周** · 3 卧 2 卫 · 家具待核实 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-docklands-445760548) 需联系中介
+[Realestate](https://www.realestate.com.au/property-apartment-vic-docklands-445760548) 需联系中介　·　[Domain](https://www.domain.com.au/3001-100-lorimer-street-docklands-vic-3008-18491705) 有预约入口
+
+**[B090 · 3001/1 Balston Street, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B090)**  
+**A$1,260/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
+[Domain](https://www.domain.com.au/3001-1-balston-street-southbank-vic-3006-18120697) 有预约入口
 
 **[A050 · 1208/119 A'Beckett Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A050)**  
 **A$1,270/周** · 3 卧 2 卫 · 部分家具 · 广告标注可立即入住  
@@ -293,10 +305,6 @@
 **[A051 · 2601/483 Swanston Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A051)**  
 **A$1,280/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445191824) 需联系中介
-
-**[A052 · 1404/633 Little Lonsdale Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A052)**  
-**A$1,300/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445181016) 看房待核实
 
 **[A053 · 4102/38 Rose Lane, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A053)**  
 **A$1,300/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
@@ -328,7 +336,7 @@
 
 **[B042 · 1118/60 Siddeley Street, Docklands](https://binng907.github.io/melbourne-rent-map/?id=B042)**  
 **A$1,300/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-docklands-445718480) 需联系中介　·　[Domain](https://www.domain.com.au/1118-60-siddeley-street-docklands-vic-3008-18487527) 需联系中介　·　[其他来源](https://www.barryplant.com.au/rental-properties/1118-60-siddeley-street-docklands-vic-3008-214206/) 需联系中介
+[Realestate](https://www.realestate.com.au/property-apartment-vic-docklands-445718480) 需联系中介　·　[Domain](https://www.domain.com.au/1118-60-siddeley-street-docklands-vic-3008-18487527) 看房待核实　·　[其他来源](https://www.barryplant.com.au/rental-properties/1118-60-siddeley-street-docklands-vic-3008-214206/) 需联系中介
 
 **[B043 · 2004/80 Lorimer Street, Docklands](https://binng907.github.io/melbourne-rent-map/?id=B043)**  
 **A$1,300/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
@@ -340,15 +348,15 @@
 
 **[B044 · 4601/260 City Road, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B044)**  
 **A$1,340/周** · 3 卧 3 卫 · 家具待核实 · 广告标注可立即入住  
-[Domain](https://www.domain.com.au/4601-260-city-road-southbank-vic-3006-18311373) 看房待核实
-
-**[A010 · 4104/120 A'Beckett Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A010)**  
-**A$1,350/周** · 3 卧 2 卫 · 带家具 · 2027 年 1 月 1 日起  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445736728) 需联系中介　·　[Domain](https://www.domain.com.au/4104-120-a-beckett-street-melbourne-vic-3000-18485721) 需联系中介
+[Domain](https://www.domain.com.au/4601-260-city-road-southbank-vic-3006-18311373) 需联系中介
 
 **[A057 · 1703/500 Elizabeth Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A057)**  
 **A$1,350/周** · 3 卧 2 卫 · 家具待核实 · 广告标注可立即入住  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445430164) 需联系中介　·　[Domain](https://www.domain.com.au/1703-500-elizabeth-street-melbourne-vic-3000-18413441) 看房待核实
+
+**[A058 · 7306/462 Elizabeth Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A058)**  
+**A$1,350/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
+[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-427185926) 需联系中介　·　[Domain](https://www.domain.com.au/7306-462-elizabeth-street-melbourne-vic-3000-13473465) 有预约入口　·　[其他来源](https://www.onthehouse.com.au/property-for-rent/vic/melbourne-3000/7306-462-elizabeth-st-melbourne-vic-3000-14595120) 看房待核实
 
 **[B045 · 913/23 Batman Street, West Melbourne](https://binng907.github.io/melbourne-rent-map/?id=B045)**  
 **A$1,350/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
@@ -361,6 +369,10 @@
 **[B076 · 1805/18 Hoff Boulevard, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B076)**  
 **A$1,350/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445787700) 需联系中介　·　[Domain](https://www.domain.com.au/1805-18-hoff-bvd-southbank-vic-3006-18497921) 需联系中介
+
+**[B086 · 3708/344 City Road, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B086)**  
+**A$1,365/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
+[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445804248) 需联系中介
 
 **[B048 · 5406/160 Victoria Street, Carlton](https://binng907.github.io/melbourne-rent-map/?id=B048)**  
 **A$1,380/周** · 3 卧 2 卫 · 家具可选 · 广告标注可立即入住  
@@ -384,19 +396,11 @@
 
 **[B051 · 5404/88 Queens Bridge Street, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B051)**  
 **A$1,400/周** · 3 卧 2 卫 · 无家具 · 广告标注可立即入住  
-[其他来源](https://www.tenantapp.com.au/Rentals/ViewListing/6371087?close=) 需联系中介
+[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445717736) 需联系中介　·　[Domain](https://www.domain.com.au/5404-88-queens-bridge-street-southbank-vic-3006-18481338) 有预约入口　·　[其他来源](https://www.tenantapp.com.au/Rentals/ViewListing/6371087?close=) 需联系中介
 
 **[B052 · 5405/88 Queens Bridge Street, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B052)**  
 **A$1,400/周** · 3 卧 2 卫 · 家具待核实 · 广告标注可立即入住  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445658212) 需联系中介　·　[Domain](https://www.domain.com.au/5405-88-queens-bridge-southbank-vic-3006-18467349) 有预约入口　·　[其他来源](https://lucasre.com.au/listings/residential_rental-R2-5388908-southbank) 看房待核实
-
-**[B070 · 2206/70 Dorcas Street, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B070)**  
-**A$1,400/周** · 3 卧 3 卫 · 家具待核实 · 广告标注可立即入住  
-[Domain](https://www.domain.com.au/2206-70-dorcas-street-southbank-vic-3006-17268330) 看房待核实　·　[其他来源](https://www.ratemyagent.com.au/real-estate-agency/starr-property-group-caroline-springs/leasing/property-listings/2206-70-dorcas-street-southbank-aiglhw) 需联系中介
-
-**[A060 · 5807/442 Elizabeth Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A060)**  
-**A$1,450/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445454344) 需联系中介　·　[Domain](https://www.domain.com.au/5807-442-elizabeth-street-melbourne-vic-3000-18419348) 有预约入口
 
 **[B015 · 1506/153 Sturt Street, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B015)**  
 **A$1,500/周** · 3 卧 2 卫 · 带家具 · 2027 年 1 月 8 日起  
@@ -404,7 +408,7 @@
 
 **[B054 · 608/3 Aquitania Way, Docklands](https://binng907.github.io/melbourne-rent-map/?id=B054)**  
 **A$1,500/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-docklands-444155628) 需联系中介
+[Realestate](https://www.realestate.com.au/property-apartment-vic-docklands-444155628) 需联系中介　·　[Domain](https://www.domain.com.au/608-3-aquitania-way-docklands-vic-3008-18111358) 需联系中介
 
 **[A061 · 4401/63 La Trobe Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A061)**  
 **A$1,550/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
@@ -412,11 +416,11 @@
 
 **[A086 · 2401/63 La Trobe Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A086)**  
 **A$1,550/周** · 3 卧 2 卫 · 带家具 · 2027 年 1 月 25 日起  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445806600) 需联系中介　·　[Domain](https://www.domain.com.au/2401-63-la-trobe-street-melbourne-vic-3000-17425216) 看房待核实
+[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445806600) 需联系中介
 
 **[B056 · 3401/344 City Road, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B056)**  
-**A$1,585/周** · 3 卧 2 卫 · 带家具 · 2026 年 12 月 30 日起  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445752364) 看房待核实　·　[Domain](https://www.domain.com.au/3401-344-city-road-southbank-vic-3006-17768827) 未见预约入口
+**A$1,585/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
+[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445752364) 需联系中介　·　[Domain](https://www.domain.com.au/3401-344-city-road-southbank-vic-3006-17768827) 未见预约入口
 
 **[A062 · 3510/101 Therry Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A062)**  
 **A$1,600/周** · 3 卧 2 卫 · 无家具 · 广告标注可立即入住  
@@ -438,6 +442,10 @@
 **A$1,800/周** · 3 卧 2 卫 · 无家具 · 广告标注可立即入住  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445109560) 需联系中介
 
+**[B087 · 5204/88 Queens Bridge Street, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B087)**  
+**A$1,800/周** · 3 卧 2 卫 · 无家具 · 广告标注可立即入住  
+[Domain](https://www.domain.com.au/5204-88-queens-bridge-street-southbank-vic-3006-18161874) 有预约入口
+
 **[B058 · 5401/88 Queens Bridge Street, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B058)**  
 **A$1,950/周** · 3 卧 3 卫 · 家具待核实 · 广告标注可立即入住  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445044916) 需联系中介
@@ -445,6 +453,10 @@
 **[A064 · 13/1 Mackenzie Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A064)**  
 **A$2,000/周** · 3 卧 3 卫 · 无家具 · 广告标注可立即入住  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445408496) 看房待核实　·　[Domain](https://www.domain.com.au/13-1-mackenzie-street-melbourne-vic-3000-18408219) 需联系中介
+
+**[B060 · 4001/103 South Wharf Drive, Docklands](https://binng907.github.io/melbourne-rent-map/?id=B060)**  
+**A$2,000/周** · 3 卧 3 卫 · 无家具 · 广告标注可立即入住  
+[Realestate](https://www.realestate.com.au/property-apartment-vic-docklands-444462468) 需联系中介　·　[Domain](https://www.domain.com.au/4001-103-south-wharf-drive-docklands-vic-3008-18180731) 有预约入口
 
 **[B068 · 5605/1 Queensbridge Square, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B068)**  
 **A$2,250/周** · 3 卧 3 卫 · 家具待核实 · 广告标注可立即入住  
@@ -464,7 +476,11 @@
 
 **[B072 · 252 Rathdowne Street, Carlton](https://binng907.github.io/melbourne-rent-map/?id=B072)**  
 **A$1,753/周** · 4 卧 2 卫 · 家具待核实 · 2027 年 1 月 10 日起  
-[Realestate](https://www.realestate.com.au/property-house-vic-carlton-445438956) 需联系中介　·　[Domain](https://www.domain.com.au/252-rathdowne-street-carlton-vic-3053-18415472) 有预约入口　·　[其他来源](https://www.tamagold.com/property?property_id=1881302%2F252-rathdowne-street-carlton) 看房待核实
+[Realestate](https://www.realestate.com.au/property-house-vic-carlton-445438956) 需联系中介　·　[Domain](https://www.domain.com.au/252-rathdowne-street-carlton-vic-3053-18415472) 看房待核实　·　[其他来源](https://www.tamagold.com/property?property_id=1881302%2F252-rathdowne-street-carlton) 看房待核实
+
+**[B074 · 29 Drummond Street, Carlton](https://binng907.github.io/melbourne-rent-map/?id=B074)**  
+**A$1,800/周** · 6 卧 3 卫 · 无家具 · 广告标注可立即入住  
+[Domain](https://www.domain.com.au/29-drummond-street-carlton-vic-3053-11093755) 需联系中介
 
 [回到索引](#墨尔本整租索引)
 
@@ -481,6 +497,10 @@
 **[A068 · 608/270 King Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A068)**  
 **A$950/周** · 3 卧 2 卫 · 家具待核实 · 广告标注可立即入住  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445337668) 看房待核实　·　[其他来源](https://www.homely.com.au/homes/608-270-king-street-melbourne-vic-3000/13638647) 看房待核实
+
+**[B089 · 58/79 Whiteman Street, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B089)**  
+**A$950/周** · 3 卧 2 卫 · 部分家具 · 广告标注可立即入住  
+[Domain](https://www.domain.com.au/58-79-whiteman-street-southbank-vic-3006-18261926) 有预约入口
 
 **[A028 · 1715/228 A'Beckett Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A028)**  
 **A$1,000/周** · 3 卧 2 卫 · 部分家具 · 广告标注可立即入住  
@@ -500,7 +520,11 @@
 
 **[B069 · 1300/241 City Road, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B069)**  
 **A$1,050/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445764704) 需联系中介　·　[其他来源](https://ereal.com.au/rental-detail/?id=36737) 看房待核实
+[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445764704) 需联系中介　·　[其他来源](https://ereal.com.au/rental-detail/?id=36737) 需联系中介
+
+**[B091 · 305/22 Kavanagh Street, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B091)**  
+**A$1,080/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
+[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-423295710) 需联系中介　·　[Domain](https://www.domain.com.au/305-22-kavanagh-st-southbank-vic-3006-12031652) 需联系中介
 
 **[B064 · 40 Canning Street, Carlton](https://binng907.github.io/melbourne-rent-map/?id=B064)**  
 **A$1,095/周** · 3 卧 2 卫 · 家具待核实 · 起租日待核实  
@@ -509,6 +533,10 @@
 **[A034 · 1001/11 Cohen Place, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A034)**  
 **A$1,100/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445674440) 看房待核实　·　[Domain](https://www.domain.com.au/1001-11-cohen-place-melbourne-vic-3000-18471280) 看房待核实
+
+**[A089 · 389/299 Spring Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A089)**  
+**A$1,100/周** · 3 卧 2 卫 · 无家具 · 广告标注可立即入住  
+[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445415160) 看房待核实
 
 **[A040 · 1601/265 Exhibition Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A040)**  
 **A$1,200/周** · 3 卧 2 卫 · 家具待核实 · 2026 年 12 月 11 日起  
@@ -558,9 +586,17 @@
 **A$1,350/周** · 3 卧 2 卫 · 无家具 · 广告标注可立即入住  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445529944) 01/09 10:55–11:10　·　[Domain](https://www.domain.com.au/2011-7-riverside-quay-southbank-vic-3006-18433236) 看房待核实
 
+**[B070 · 2206/70 Dorcas Street, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B070)**  
+**A$1,400/周** · 3 卧 3 卫 · 家具待核实 · 广告标注可立即入住  
+[Domain](https://www.domain.com.au/2206-70-dorcas-street-southbank-vic-3006-17268330) 看房待核实　·　[其他来源](https://www.ratemyagent.com.au/real-estate-agency/starr-property-group-caroline-springs/leasing/property-listings/2206-70-dorcas-street-southbank-aiglhw) 看房待核实
+
 **[A012 · 1306/181 Exhibition Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A012)**  
 **A$1,439/周** · 3 卧 2 卫 · 带家具 · 2027 年 1 月 6 日起  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445659352) 需联系中介　·　[其他来源](https://www.apartmentlivingmelbourne.com.au/properties/1306-181-exhibition-street-melbourne-cbd/) 看房待核实
+
+**[A060 · 5807/442 Elizabeth Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A060)**  
+**A$1,450/周** · 3 卧 2 卫 · 带家具 · 2027 年 2 月 1 日起  
+[Realestate](https://www.realestate.com.au/property-apartment-vic-melbourne-445454344) 需联系中介　·　[Domain](https://www.domain.com.au/5807-442-elizabeth-street-melbourne-vic-3000-18419348) 有预约入口
 
 **[A013 · 1703/318 Little Lonsdale Street, Melbourne](https://binng907.github.io/melbourne-rent-map/?id=A013)**  
 **A$1,495/周** · 3 卧 2 卫 · 带家具 · 2027 年 1 月 7 日起  
@@ -572,11 +608,11 @@
 
 **[B081 · 3608/344 City Road, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B081)**  
 **A$1,570/周** · 3 卧 2 卫 · 家具待核实 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445332588) 看房待核实
+[Realestate](https://www.realestate.com.au/property-apartment-vic-southbank-445332588) 看房待核实　·　[Domain](https://www.domain.com.au/3608-344-city-road-southbank-vic-3006-18388835) 看房待核实
 
 **[B055 · 301/7 Siddeley Street, Docklands](https://binng907.github.io/melbourne-rent-map/?id=B055)**  
 **A$1,600/周** · 3 卧 2 卫 · 家具待核实 · 广告标注可立即入住  
-[Realestate](https://www.realestate.com.au/property-apartment-vic-docklands-445588700) 看房待核实　·　[Domain](https://www.domain.com.au/301-7-siddeley-street-docklands-vic-3008-18448696) 需联系中介
+[Realestate](https://www.realestate.com.au/property-apartment-vic-docklands-445588700) 看房待核实　·　[Domain](https://www.domain.com.au/301-7-siddeley-street-docklands-vic-3008-18448696) 未见预约入口
 
 **[B077 · 7606/70 Southbank Boulevard, Southbank](https://binng907.github.io/melbourne-rent-map/?id=B077)**  
 **A$1,695/周** · 3 卧 2 卫 · 带家具 · 广告标注可立即入住  
@@ -585,10 +621,6 @@
 **[B057 · 4005/648 Flinders Street, Docklands](https://binng907.github.io/melbourne-rent-map/?id=B057)**  
 **A$1,740/周** · 3 卧 2 卫 · 无家具 · 广告标注可立即入住  
 [Realestate](https://www.realestate.com.au/property-apartment-vic-docklands-445241000) 看房待核实　·　[Domain](https://www.domain.com.au/4005-648-flinders-street-docklands-vic-3008-18366203) 看房待核实
-
-**[B074 · 29 Drummond Street, Carlton](https://binng907.github.io/melbourne-rent-map/?id=B074)**  
-**A$1,800/周** · 6 卧 3 卫 · 无家具 · 2026 年 12 月 21 日起  
-[Domain](https://www.domain.com.au/29-drummond-street-carlton-vic-3053-11093755) 看房待核实
 
 **[B071 · 104 South Wharf Drive, Docklands](https://binng907.github.io/melbourne-rent-map/?id=B071)**  
 **A$1,850/周** · 4 卧 4 卫 · 带家具 · 2027 年 1 月 25 日起  
